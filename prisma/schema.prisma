@@ -17,6 +17,8 @@ model Luminaria {
   id        Int      @id @default(autoincrement())
   codigo    String?  @unique
   direccion String?
+  latitud   Float?
+  longitud  Float?
   sector    String
   potencia  Int
   estado    String   @default("encendida")
